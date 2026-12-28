@@ -135,14 +135,20 @@ img {
 
 .header .gnb ul {
   display: flex;
-  gap: 28px;
   font-size: 13px;
   font-weight: 700;
   color: #333;
 }
 
+.header .gnb a {
+  display: block;
+  padding: 12px 18px;
+}
+
 .header .gnb a:hover {
-  color: #00704a;
+  background-color: #2c2a29;
+  color: #669900;
+  text-decoration: underline;
 }
 
 
