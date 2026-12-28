@@ -144,7 +144,8 @@ img {
 
 .header .gnb a {
   display: block;
-  padding: 12px 18px 24px;
+  padding: 12px 18px 25px;
+  margin-bottom: -1px;
 }
 
 .header .gnb a:hover {
