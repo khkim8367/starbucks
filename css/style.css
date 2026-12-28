@@ -195,24 +195,24 @@ img {
 }
 
 .hero .drink1 {
-  bottom: 40px;
-  left: 0;
+  bottom: 20px;
+  left: -40px;
   z-index: 2;
-  max-height: 430px;
+  max-height: 440px;
 }
 
 .hero .drink2 {
-  top: 50px;
-  left: 190px;
-  z-index: 1;
-  max-height: 410px;
+  bottom: 40px;
+  right: 0px;
+  z-index: 3;
+  max-height: 300px;
 }
 
 .hero .drink3 {
-  bottom: 40px;
-  right: 0;
-  z-index: 3;
-  max-height: 360px;
+  top: 80px;
+  left: 340px;
+  z-index: 1;
+  max-height: 290px;
 }
 
 
@@ -505,7 +505,7 @@ img {
 
 .store .store-img2 {
   position: absolute;
-  bottom: 0;
+  bottom: 40px;
   right: 20px;
   width: 220px;
 }
@@ -566,7 +566,7 @@ img {
 }
 
 .footer-logo img {
-  width: 14px;
+  width: 24px;
 }
 
 .footer-bottom {
