@@ -279,5 +279,15 @@
     </div>
   </footer>
 
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const drinks = document.querySelectorAll('.hero > .inner > .img-box img');
+      drinks.forEach((img, index) => {
+        setTimeout(() => {
+          img.classList.add('show');
+        }, 500 + index * 800);
+      });
+    });
+  </script>
 </body>
 </html>
